@@ -1,0 +1,4 @@
+{
+  "reference_date": "2026-12-01",
+  "reference_date_meaning": "The fixed 'today' for every date calculation (days until renewal, notice deadlines). Use this instead of the system clock so results are the same on every machine and every day."
+}

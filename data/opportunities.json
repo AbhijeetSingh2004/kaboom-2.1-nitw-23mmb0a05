@@ -1,0 +1,12 @@
+[
+  {"opportunity_id": "OPP001", "account_id": "ACC001", "opportunity_name": "Northwind Logistics - Workflow Automation Platform", "stage": "closed_won", "expected_value": 120000, "currency": "USD", "close_date": "2025-12-15", "primary_contact_id": "CON001"},
+  {"opportunity_id": "OPP002", "account_id": "ACC002", "opportunity_name": "Northwind Freight - Dispatch Automation", "stage": "closed_won", "expected_value": 54000, "currency": "USD", "close_date": "2026-06-20", "primary_contact_id": "CON003"},
+  {"opportunity_id": "OPP003", "account_id": "ACC003", "opportunity_name": "Halvorsen Precision - Shop Floor Workflows", "stage": "closed_won", "expected_value": 96000, "currency": "EUR", "close_date": "2026-02-20", "primary_contact_id": "CON005"},
+  {"opportunity_id": "OPP004", "account_id": "ACC004", "opportunity_name": "Calder Ridge Health - Patient Intake Automation", "stage": "closed_won", "expected_value": 150000, "currency": "GBP", "close_date": "2024-12-10", "primary_contact_id": "CON007"},
+  {"opportunity_id": "OPP005", "account_id": "ACC005", "opportunity_name": "Brightcart - Store Operations Automation", "stage": "closed_won", "expected_value": 75000, "currency": "USD", "close_date": "2026-08-28", "primary_contact_id": "CON009"},
+  {"opportunity_id": "OPP006", "account_id": "ACC006", "opportunity_name": "Larkmont Mutual - Finance Ops Enterprise Rollout", "stage": "legal_review", "expected_value": 210000, "currency": "USD", "close_date": "2026-12-19", "primary_contact_id": "CON011"},
+  {"opportunity_id": "OPP007", "account_id": "ACC007", "opportunity_name": "Ember Coast Energy - Field Service Workflows", "stage": "closed_won", "expected_value": 88000, "currency": "USD", "close_date": "2026-03-31", "primary_contact_id": "CON013"},
+  {"opportunity_id": "OPP008", "account_id": "ACC008", "opportunity_name": "Kestrel & Finch - Plant Operations Automation", "stage": "closed_won", "expected_value": 42000, "currency": "USD", "close_date": "2025-09-30", "primary_contact_id": "CON015"},
+  {"opportunity_id": "OPP009", "account_id": "ACC009", "opportunity_name": "Solenne Biologics - Lab Workflow Pilot", "stage": "closed_lost", "expected_value": 36000, "currency": "USD", "close_date": "2026-05-15", "primary_contact_id": "CON018"},
+  {"opportunity_id": "OPP010", "account_id": "ACC010", "opportunity_name": "Verabrook Insurance - Claims Workflow Expansion", "stage": "proposal", "expected_value": 64000, "currency": "USD", "close_date": "2027-01-31", "primary_contact_id": "CON019"}
+]

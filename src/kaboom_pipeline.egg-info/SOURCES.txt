@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/kaboom_pipeline.egg-info/PKG-INFO
+src/kaboom_pipeline.egg-info/SOURCES.txt
+src/kaboom_pipeline.egg-info/dependency_links.txt
+src/kaboom_pipeline.egg-info/top_level.txt
+src/pipeline/__init__.py
+src/pipeline/config.py
+src/pipeline/ingest.py

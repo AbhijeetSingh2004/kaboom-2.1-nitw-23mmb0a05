@@ -1,8 +1,8 @@
-# Kaboom AI take-home: [problem ID and title]
+# Kaboom AI take-home: 2.1 Order form terms extraction and account linking
 
-- **Name:**
-- **College and roll number:**
-- **Problem:** [for example, 2.1 Order form terms extraction and account linking]
+- **Name: Abhijeet Singh**
+- **College and roll number: NIT Warangal and 23MMB0A05**
+- **Problem: 2.1 Order form terms extraction and account linking** 
 
 ## Demo video
 

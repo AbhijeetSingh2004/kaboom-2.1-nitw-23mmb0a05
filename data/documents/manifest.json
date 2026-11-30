@@ -1,0 +1,142 @@
+{
+  "generated_from": "ground_truth.json",
+  "seed": 20261201,
+  "documents": [
+    {
+      "document_id": "DOC001",
+      "template_id": "TEMPLATE_A",
+      "source": "generated",
+      "input_file": "DOC001.docx",
+      "input_format": "docx",
+      "editable_source": "docx/DOC001.docx",
+      "image_only": false,
+      "sha256": "d1743320d55186c5cd047356666c3fddcebbcc23a5124310951f845b0862935e"
+    },
+    {
+      "document_id": "DOC002",
+      "template_id": "TEMPLATE_C",
+      "source": "generated",
+      "input_file": "DOC002.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC002.docx",
+      "image_only": false,
+      "sha256": "2e38ffddccdfaeb1cd058896d81ae1c0a63c04e7ea7e16465d1c1aa7b9a6114a"
+    },
+    {
+      "document_id": "DOC003",
+      "template_id": "TEMPLATE_A",
+      "source": "generated",
+      "input_file": "DOC003.docx",
+      "input_format": "docx",
+      "editable_source": "docx/DOC003.docx",
+      "image_only": false,
+      "sha256": "0fa428dd0075c75593b37d2478d9a5642c6eab0d18e011a5cdb90c6e338c90ef"
+    },
+    {
+      "document_id": "DOC004",
+      "template_id": "TEMPLATE_C",
+      "source": "generated",
+      "input_file": "DOC004.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC004.docx",
+      "image_only": false,
+      "sha256": "8c9d7f71afc01bbde371c95f90b57841f1d19a7a1b6ce997a6bc88f3abafd3b8"
+    },
+    {
+      "document_id": "DOC005",
+      "template_id": "TEMPLATE_A",
+      "source": "generated",
+      "input_file": "DOC005.docx",
+      "input_format": "docx",
+      "editable_source": "docx/DOC005.docx",
+      "image_only": false,
+      "sha256": "2a6726e72f7ccbd65cebd1244971cf355b4c41a1537415f3d8ff0549223fa669"
+    },
+    {
+      "document_id": "DOC006",
+      "template_id": "TEMPLATE_B",
+      "source": "generated",
+      "input_file": "DOC006.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC006.docx",
+      "image_only": false,
+      "sha256": "8ac9e1c49063731b081d81785f8ed7daf263816a8a634cff2bd27f27d298ad6f"
+    },
+    {
+      "document_id": "DOC007",
+      "template_id": "TEMPLATE_D",
+      "source": "generated",
+      "input_file": "DOC007.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC007.docx",
+      "image_only": true,
+      "scan_params": {
+        "rotation": 0.8,
+        "seed_offset": 7,
+        "crop": [
+          0,
+          0
+        ]
+      },
+      "sha256": "f7b4efa99e23b47a69747748bbfb41cee190202dcd876c0123b5c906ecd85716"
+    },
+    {
+      "document_id": "DOC008",
+      "template_id": "TEMPLATE_A",
+      "source": "generated",
+      "input_file": "DOC008.docx",
+      "input_format": "docx",
+      "editable_source": "docx/DOC008.docx",
+      "image_only": false,
+      "sha256": "95177830269ca3c0e29cb812cf9ecf2b92608a88de685aaabbaa4b236897c9b7"
+    },
+    {
+      "document_id": "DOC009",
+      "template_id": "TEMPLATE_B",
+      "source": "generated",
+      "input_file": "DOC009.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC009.docx",
+      "image_only": false,
+      "sha256": "7231496178d927fefdb5f8b31e4c0cdec1e38e8dcef8e6dfdecc78d019277dbc"
+    },
+    {
+      "document_id": "DOC010",
+      "template_id": "TEMPLATE_C",
+      "source": "generated",
+      "input_file": "DOC010.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC010.docx",
+      "image_only": false,
+      "sha256": "67cbbcd8e1a863b36a3adaa33112abee9e42d68b0bd25bba8fcde54433e37858"
+    },
+    {
+      "document_id": "DOC011",
+      "template_id": "TEMPLATE_B",
+      "source": "generated",
+      "input_file": "DOC011.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC011.docx",
+      "image_only": false,
+      "sha256": "fac5374cfd1bc738e8667a2a8ad391220f544a93c8f4e3344dcedfc81f199ed3"
+    },
+    {
+      "document_id": "DOC012",
+      "template_id": "TEMPLATE_D",
+      "source": "generated",
+      "input_file": "DOC012.pdf",
+      "input_format": "pdf",
+      "editable_source": "docx/DOC012.docx",
+      "image_only": true,
+      "scan_params": {
+        "rotation": -0.5,
+        "seed_offset": 12,
+        "crop": [
+          6,
+          4
+        ]
+      },
+      "sha256": "b485ddb460b750e18fb556867f22a8432dc887d302b146f2e987ba15b6d48a8c"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {"account_id": "ACC001", "company_name": "Northwind Logistics Group", "aliases": ["Northwind Logistics", "NW Logistics", "Northwind Group"], "domain": "northwindlogistics.example", "industry": "Logistics", "account_tier": "Tier 1"},
+  {"account_id": "ACC002", "company_name": "Northwind Freight Solutions", "aliases": ["Northwind Freight", "NFS"], "domain": "nwfreight.example", "industry": "Logistics", "account_tier": "Tier 2"},
+  {"account_id": "ACC003", "company_name": "Halvorsen Precision Manufacturing", "aliases": ["Halvorsen Precision", "Halvorsen Mfg", "HPM"], "domain": "halvorsen-precision.example", "industry": "Manufacturing", "account_tier": "Tier 1"},
+  {"account_id": "ACC004", "company_name": "Calder Ridge Health Network", "aliases": ["Calder Ridge Health", "CRHN"], "domain": "crhn.example", "industry": "Healthcare", "account_tier": "Tier 1"},
+  {"account_id": "ACC005", "company_name": "Brightcart Retail Holdings", "aliases": ["Brightcart", "BrightCart Stores"], "domain": "brightcart.example", "industry": "Retail", "account_tier": "Tier 2"},
+  {"account_id": "ACC006", "company_name": "Larkmont Mutual Financial", "aliases": ["Larkmont Mutual", "LMF"], "domain": "larkmontmutual.example", "industry": "Financial Services", "account_tier": "Tier 1"},
+  {"account_id": "ACC007", "company_name": "Ember Coast Energy", "aliases": ["Ember Coast", "ECE"], "domain": "embercoast-energy.example", "industry": "Energy", "account_tier": "Tier 2"},
+  {"account_id": "ACC008", "company_name": "Kestrel & Finch Foods", "aliases": ["Kestrel Foods", "K&F Foods"], "domain": "kfoods.example", "industry": "Food Manufacturing", "account_tier": "Tier 3"},
+  {"account_id": "ACC009", "company_name": "Solenne Biologics", "aliases": [], "domain": "solenne-bio.example", "industry": "Life Sciences", "account_tier": "Tier 3"},
+  {"account_id": "ACC010", "company_name": "Verabrook Insurance Group", "aliases": ["Verabrook Insurance", "Pellmore Assurance"], "domain": "pellmore.example", "industry": "Financial Services", "account_tier": "Tier 2"}
+]
