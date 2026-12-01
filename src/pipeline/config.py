@@ -66,6 +66,7 @@ OCR_LOW_CONFIDENCE = 60       # OCR lines below this confidence (0-100) count as
 # Set them in .env, never in code.
 TESSERACT_CMD = os.getenv("TESSERACT_CMD") or None
 POPPLER_PATH = os.getenv("POPPLER_PATH") or None
+MAX_QUOTE_LINES = 4           # a quote spanning more lines than this is too vague to count as evidence
 
 
 # Text that was read, cached by file hash. OCR output differs between Tesseract
