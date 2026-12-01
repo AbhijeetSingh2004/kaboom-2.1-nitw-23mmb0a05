@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC010",
+  "document_sha256": "67cbbcd8e1a863b36a3adaa33112abee9e42d68b0bd25bba8fcde54433e37858",
+  "text_sha256": "472feb14a94d84d32bb51efe4e0568aa23fa39b6527a8a18b1fa204ee3b54965",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] ORDER FORM\n[2] Order Form No. OF-2026-009\n[3] This Order Form is entered into by and between Kaboom Software, Inc., a Delaware corporation with offices at\n[4] 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA (“Kaboom”), and Larkmont Mutual Financial,\n[5] with offices at 310 Larkmont Plaza, Charlotte, NC 28202, USA (“Customer”), and is effective as of January 22,\n[6] 2026.\n[7] 1. Incorporation of Agreement. This Order Form is governed by and incorporates the terms of the Master\n[8] Subscription Agreement between the parties dated November 14, 2025 (the “Agreement”). Capitalised terms not\n[9] defined herein have the meanings given to them in the Agreement.\n[10] 2. Subscribed Services. Kaboom shall provide Customer with access to the Kaboom Workflow Automation\n[11] Platform – Finance Operations Department Edition (the “Subscribed Services”) in accordance with the Agreement\n[12] and the applicable documentation.\n[13] 3. Subscription Term. The subscription shall commence on February 1, 2026 and shall continue for a period of\n[14] twelve (12) months (the “Subscription Term”).\n[15] 4. Fees. In consideration of the Subscribed Services, Customer shall pay Kaboom total fees of USD 45,000 for the\n[16] Subscription Term.\n[17] 5. Invoicing and Payment. Kaboom shall invoice Customer annually in advance. All undisputed amounts are due\n[18] and payable within thirty (30) days of the date of the applicable invoice.\n[19] 6. Renewal. This Order Form may be renewed for successive twelve (12) month periods upon mutual written\n[20] agreement of the parties. Unless either party provides reasonable prior notice of non-renewal, the subscription\n[21] shall continue on the same terms.\n[22] 7. Taxes. All fees are exclusive of taxes. Customer shall be responsible for all sales, use, value-added and similar\n[23] taxes, excluding taxes based on Kaboom’s net income.\n[24] 8. Limitation of Liability. Kaboom’s aggregate liability under this Order Form shall not exceed the fees paid by\n[25] Customer in the twelve (12) months preceding the event giving rise to the claim.\n[26] 9. Order of Precedence. In the event of any conflict between this Order Form and the Agreement, this Order\n[27] Form shall prevail solely with respect to the Subscribed Services ordered herein.\n[28] IN WITNESS WHEREOF, the parties have caused this Order Form to be executed by their duly authorized\n[29] representatives as of the date set out below.\n[30] CUSTOMER: Larkmont Mutual Financial KABOOM SOFTWARE, INC.\n[31] Authorized Signatory Authorized Signatory\n[32] Signature: /s/ Ingrid Achterberg Signature: /s/ Daniel Okonkwo-Reyes\n[33] Name: Ingrid Achterberg Name: Daniel Okonkwo-Reyes\n[34] Title: SVP Finance Operations Title: VP Sales\n[35] Date: January 22, 2026 Date: January 22, 2026\n[36] Kaboom Order Form – Confidential – Page 1 of 1",
+  "raw_response": {
+    "content": "{\"order_form_number\":{\"value\":\"OF-2026-009\",\"status\":\"found\",\"source_quote\":\"OF-2026-009\",\"line_start\":2,\"line_end\":2},\"customer_name\":{\"value\":\"Larkmont Mutual Financial\",\"status\":\"found\",\"source_quote\":\"Larkmont Mutual Financial\",\"line_start\":4,\"line_end\":5},\"provider_name\":{\"value\":\"Kaboom Software, Inc.\",\"status\":\"found\",\"source_quote\":\"Kaboom Software, Inc.\",\"line_start\":3,\"line_end\":3},\"customer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"customer_signer_name\":{\"value\":\"Ingrid Achterberg\",\"status\":\"found\",\"source_quote\":\"Ingrid Achterberg\",\"line_start\":33,\"line_end\":33},\"customer_signer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"contract_value\":{\"value\":\"45000\",\"status\":\"found\",\"source_quote\":\"total fees of USD 45,000 for the Subscription Term\",\"line_start\":15,\"line_end\":16,\"basis\":\"total\"},\"currency\":{\"value\":\"USD\",\"status\":\"found\",\"source_quote\":\"USD\",\"line_start\":15,\"line_end\":15},\"start_date\":{\"value\":\"2026-02-01\",\"status\":\"found\",\"source_quote\":\"February 1, 2026\",\"line_start\":13,\"line_end\":13},\"term_months\":{\"value\":\"12\",\"status\":\"found\",\"source_quote\":\"twelve (12) months\",\"line_start\":14,\"line_end\":14},\"end_date\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"renewal\":{\"value\":null,\"status\":\"ambiguous\",\"source_quote\":\"This Order Form may be renewed for successive twelve (12) month periods upon mutual written agreement of the parties. Unless either party provides reasonable prior notice of non-renewal, the subscription shall continue on the same terms.\",\"line_start\":19,\"line_end\":21,\"renewal_period_months\":null},\"notice_period_days\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"payment_terms\":{\"value\":\"Net 30\",\"status\":\"found\",\"source_quote\":\"within thirty (30) days of the date of the applicable invoice\",\"line_start\":18,\"line_end\":18}}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1255,
+      "output_tokens": 3236,
+      "total_tokens": 4491,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 2630
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2026-009",
+      "status": "found",
+      "source_quote": "OF-2026-009",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "customer_name": {
+      "value": "Larkmont Mutual Financial",
+      "status": "found",
+      "source_quote": "Larkmont Mutual Financial",
+      "line_start": 4,
+      "line_end": 5
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 3,
+      "line_end": 3
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Ingrid Achterberg",
+      "status": "found",
+      "source_quote": "Ingrid Achterberg",
+      "line_start": 33,
+      "line_end": 33
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": "45000",
+      "status": "found",
+      "source_quote": "total fees of USD 45,000 for the Subscription Term",
+      "line_start": 15,
+      "line_end": 16,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "USD",
+      "status": "found",
+      "source_quote": "USD",
+      "line_start": 15,
+      "line_end": 15
+    },
+    "start_date": {
+      "value": "2026-02-01",
+      "status": "found",
+      "source_quote": "February 1, 2026",
+      "line_start": 13,
+      "line_end": 13
+    },
+    "term_months": {
+      "value": "12",
+      "status": "found",
+      "source_quote": "twelve (12) months",
+      "line_start": 14,
+      "line_end": 14
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": null,
+      "status": "ambiguous",
+      "source_quote": "This Order Form may be renewed for successive twelve (12) month periods upon mutual written agreement of the parties. Unless either party provides reasonable prior notice of non-renewal, the subscription shall continue on the same terms.",
+      "line_start": 19,
+      "line_end": 21,
+      "renewal_period_months": null
+    },
+    "notice_period_days": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "payment_terms": {
+      "value": "Net 30",
+      "status": "found",
+      "source_quote": "within thirty (30) days of the date of the applicable invoice",
+      "line_start": 18,
+      "line_end": 18
+    }
+  }
+}

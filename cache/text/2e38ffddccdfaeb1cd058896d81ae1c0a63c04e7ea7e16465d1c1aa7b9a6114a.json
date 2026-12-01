@@ -1,0 +1,261 @@
+{
+  "readers": [
+    "pdf_text"
+  ],
+  "lines": [
+    {
+      "line_number": 1,
+      "page_number": 1,
+      "text": "ORDER FORM",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 2,
+      "page_number": 1,
+      "text": "Order Form No. OF-2026-031",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 3,
+      "page_number": 1,
+      "text": "This Order Form is entered into by and between Kaboom Software, Inc., a Delaware corporation with offices at",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 4,
+      "page_number": 1,
+      "text": "1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA (“Kaboom”), and Ember Coast Energy, L.L.C.,",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 5,
+      "page_number": 1,
+      "text": "with offices at 77 Saltmarsh Road, Corpus Christi, TX 78401, USA (“Customer”), and is effective as of April 2,",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 6,
+      "page_number": 1,
+      "text": "2026.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 7,
+      "page_number": 1,
+      "text": "1. Incorporation of Agreement. This Order Form is governed by and incorporates the terms of the Master",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 8,
+      "page_number": 1,
+      "text": "Subscription Agreement between the parties dated March 2, 2026 (the “Agreement”). Capitalised terms not",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 9,
+      "page_number": 1,
+      "text": "defined herein have the meanings given to them in the Agreement.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 10,
+      "page_number": 1,
+      "text": "2. Subscribed Services. Kaboom shall provide Customer with access to the Kaboom Workflow Automation",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 11,
+      "page_number": 1,
+      "text": "Platform – Field Service Edition (the “Subscribed Services”) in accordance with the Agreement and the applicable",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 12,
+      "page_number": 1,
+      "text": "documentation.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 13,
+      "page_number": 1,
+      "text": "3. Subscription Term. The subscription shall commence on April 15, 2026 and shall continue for a period of",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 14,
+      "page_number": 1,
+      "text": "twenty-four (24) months (the “Subscription Term”).",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 15,
+      "page_number": 1,
+      "text": "4. Fees. In consideration of the Subscribed Services, Customer shall pay Kaboom an annual subscription fee of",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 16,
+      "page_number": 1,
+      "text": "USD 44,000 for each year of the Subscription Term.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 17,
+      "page_number": 1,
+      "text": "5. Invoicing and Payment. Kaboom shall invoice Customer annually in advance. All undisputed amounts are due",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 18,
+      "page_number": 1,
+      "text": "and payable within thirty (30) days of the date of the applicable invoice.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 19,
+      "page_number": 1,
+      "text": "6. Renewal. Upon expiry of the Subscription Term, this Order Form shall automatically renew for successive",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 20,
+      "page_number": 1,
+      "text": "periods of twelve (12) months unless either party notifies the other in writing of its intention not to renew no later",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 21,
+      "page_number": 1,
+      "text": "than thirty (30) days prior to the expiry of the then-current term.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 22,
+      "page_number": 1,
+      "text": "7. Taxes. All fees are exclusive of taxes. Customer shall be responsible for all sales, use, value-added and similar",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 23,
+      "page_number": 1,
+      "text": "taxes, excluding taxes based on Kaboom’s net income.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 24,
+      "page_number": 1,
+      "text": "8. Limitation of Liability. Kaboom’s aggregate liability under this Order Form shall not exceed the fees paid by",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 25,
+      "page_number": 1,
+      "text": "Customer in the twelve (12) months preceding the event giving rise to the claim.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 26,
+      "page_number": 1,
+      "text": "9. Order of Precedence. In the event of any conflict between this Order Form and the Agreement, this Order",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 27,
+      "page_number": 1,
+      "text": "Form shall prevail solely with respect to the Subscribed Services ordered herein.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 28,
+      "page_number": 1,
+      "text": "IN WITNESS WHEREOF, the parties have caused this Order Form to be executed by their duly authorized",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 29,
+      "page_number": 1,
+      "text": "representatives as of the date set out below.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 30,
+      "page_number": 1,
+      "text": "CUSTOMER: Ember Coast Energy, L.L.C. KABOOM SOFTWARE, INC.",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 31,
+      "page_number": 1,
+      "text": "Authorized Signatory Authorized Signatory",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 32,
+      "page_number": 1,
+      "text": "Signature: /s/ Lucia Ferreira Signature: /s/ Daniel Okonkwo-Reyes",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 33,
+      "page_number": 1,
+      "text": "Name: Lucia Ferreira Name: Daniel Okonkwo-Reyes",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 34,
+      "page_number": 1,
+      "text": "Title: Director of Field Operations Title: VP Sales",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 35,
+      "page_number": 1,
+      "text": "Date: April 2, 2026 Date: April 2, 2026",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    },
+    {
+      "line_number": 36,
+      "page_number": 1,
+      "text": "Kaboom Order Form – Confidential – Page 1 of 1",
+      "source": "pdf_text",
+      "ocr_confidence": null
+    }
+  ],
+  "ocr_mean_confidence": null,
+  "warnings": []
+}

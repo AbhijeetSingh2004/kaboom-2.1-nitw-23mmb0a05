@@ -66,3 +66,20 @@ OCR_LOW_CONFIDENCE = 60       # OCR lines below this confidence (0-100) count as
 # Set them in .env, never in code.
 TESSERACT_CMD = os.getenv("TESSERACT_CMD") or None
 POPPLER_PATH = os.getenv("POPPLER_PATH") or None
+
+
+# Text that was read, cached by file hash. OCR output differs between Tesseract
+# versions, so the cache makes every machine see exactly the same lines.
+TEXT_CACHE_DIR = CACHE_DIR / "text"
+
+
+# --- LLM extraction ----------------------------------------------------------
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY") or None   # set in .env, never in code
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or None       # exact model name, set in .env
+LLM_TEMPERATURE = 0           # always the same answer for the same input
+LLM_MAX_RETRIES = 3           # retries on rate limits / temporary errors (free tier)
+
+# Bump this whenever the prompt or schema changes: it is part of the cache key,
+# so old answers are not reused for a new prompt.
+PROMPT_VERSION = "extraction-v1"
+EXTRACTION_CACHE_DIR = CACHE_DIR / "extractions"

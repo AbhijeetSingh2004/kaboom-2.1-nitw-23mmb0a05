@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC005",
+  "document_sha256": "2a6726e72f7ccbd65cebd1244971cf355b4c41a1537415f3d8ff0549223fa669",
+  "text_sha256": "1d5a59088e5be9f9851e644d6972100a021d0d7b39107a3d244dc153c9d850ef",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] KABOOM | Order Form No.: OF-2026-101 / Effective Date: October 27, 2026\n[2] ORDER FORM\n[3] CUSTOMER | PROVIDER\n[4] Quillfeather Analytics Ltd / 3rd Floor, 21 Wexley Street, Leeds LS1 4AP, United Kingdom / Contact: Imogen Castellanos, Head of Data Operations / imogen.castellanos@quillfeather.example | Kaboom Software, Inc. / 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA / Contact: Daniel Okonkwo-Reyes, VP Sales\n[5] Products Ordered\n[6] Kaboom Workflow Automation Platform – Standard Edition\n[7] Commercial Terms\n[8] Subscription Start Date | November 1, 2026\n[9] Subscription Term | 12 months\n[10] Currency | USD\n[11] Total Contract Value | USD 30,000.00\n[12] Billing Frequency | Annually in advance\n[13] Renewal. This Order Form will automatically renew for successive twelve (12) month periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the then-current term.\n[14] Payment Terms. Net 45. Invoices are payable within forty-five (45) days of the invoice date.\n[15] CUSTOMER: Quillfeather Analytics Ltd | KABOOM SOFTWARE, INC.\n[16] Authorized Signatory | Authorized Signatory\n[17] Signature: /s/ Imogen Castellanos | Signature: /s/ Daniel Okonkwo-Reyes\n[18] Name: Imogen Castellanos | Name: Daniel Okonkwo-Reyes\n[19] Title: Head of Data Operations | Title: VP Sales\n[20] Date: October 27, 2026 | Date: October 27, 2026",
+  "raw_response": {
+    "content": "{\n  \"order_form_number\": {\n    \"value\": \"OF-2026-101\",\n    \"status\": \"found\",\n    \"source_quote\": \"OF-2026-101\",\n    \"line_start\": 1,\n    \"line_end\": 1\n  },\n  \"customer_name\": {\n    \"value\": \"Quillfeather Analytics Ltd\",\n    \"status\": \"found\",\n    \"source_quote\": \"Quillfeather Analytics Ltd\",\n    \"line_start\": 4,\n    \"line_end\": 4\n  },\n  \"provider_name\": {\n    \"value\": \"Kaboom Software, Inc.\",\n    \"status\": \"found\",\n    \"source_quote\": \"Kaboom Software, Inc.\",\n    \"line_start\": 4,\n    \"line_end\": 4\n  },\n  \"customer_email\": {\n    \"value\": \"imogen.castellanos@quillfeather.example\",\n    \"status\": \"found\",\n    \"source_quote\": \"imogen.castellanos@quillfeather.example\",\n    \"line_start\": 4,\n    \"line_end\": 4\n  },\n  \"customer_signer_name\": {\n    \"value\": \"Imogen Castellanos\",\n    \"status\": \"found\",\n    \"source_quote\": \"Imogen Castellanos\",\n    \"line_start\": 18,\n    \"line_end\": 18\n  },\n  \"customer_signer_email\": {\n    \"value\": \"imogen.castellanos@quillfeather.example\",\n    \"status\": \"found\",\n    \"source_quote\": \"imogen.castellanos@quillfeather.example\",\n    \"line_start\": 4,\n    \"line_end\": 4\n  },\n  \"contract_value\": {\n    \"value\": \"30000.00\",\n    \"status\": \"found\",\n    \"source_quote\": \"30,000.00\",\n    \"line_start\": 11,\n    \"line_end\": 11,\n    \"basis\": \"total\"\n  },\n  \"currency\": {\n    \"value\": \"USD\",\n    \"status\": \"found\",\n    \"source_quote\": \"USD\",\n    \"line_start\": 10,\n    \"line_end\": 10\n  },\n  \"start_date\": {\n    \"value\": \"2026-11-01\",\n    \"status\": \"found\",\n    \"source_quote\": \"November 1, 2026\",\n    \"line_start\": 8,\n    \"line_end\": 8\n  },\n  \"term_months\": {\n    \"value\": \"12\",\n    \"status\": \"found\",\n    \"source_quote\": \"12 months\",\n    \"line_start\": 9,\n    \"line_end\": 9\n  },\n  \"end_date\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"renewal\": {\n    \"value\": \"auto_renew\",\n    \"status\": \"found\",\n    \"source_quote\": \"This Order Form will automatically renew for successive twelve (12) month periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the then-current term.\",\n    \"line_start\": 13,\n    \"line_end\": 13,\n    \"renewal_period_months\": 12\n  },\n  \"notice_period_days\": {\n    \"value\": \"30\",\n    \"status\": \"found\",\n    \"source_quote\": \"thirty (30) days\",\n    \"line_start\": 13,\n    \"line_end\": 13\n  },\n  \"payment_terms\": {\n    \"value\": \"Net 45\",\n    \"status\": \"found\",\n    \"source_quote\": \"Net 45\",\n    \"line_start\": 14,\n    \"line_end\": 14\n  }\n}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 910,
+      "output_tokens": 5683,
+      "total_tokens": 6593,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 4686
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2026-101",
+      "status": "found",
+      "source_quote": "OF-2026-101",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "customer_name": {
+      "value": "Quillfeather Analytics Ltd",
+      "status": "found",
+      "source_quote": "Quillfeather Analytics Ltd",
+      "line_start": 4,
+      "line_end": 4
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 4,
+      "line_end": 4
+    },
+    "customer_email": {
+      "value": "imogen.castellanos@quillfeather.example",
+      "status": "found",
+      "source_quote": "imogen.castellanos@quillfeather.example",
+      "line_start": 4,
+      "line_end": 4
+    },
+    "customer_signer_name": {
+      "value": "Imogen Castellanos",
+      "status": "found",
+      "source_quote": "Imogen Castellanos",
+      "line_start": 18,
+      "line_end": 18
+    },
+    "customer_signer_email": {
+      "value": "imogen.castellanos@quillfeather.example",
+      "status": "found",
+      "source_quote": "imogen.castellanos@quillfeather.example",
+      "line_start": 4,
+      "line_end": 4
+    },
+    "contract_value": {
+      "value": "30000.00",
+      "status": "found",
+      "source_quote": "30,000.00",
+      "line_start": 11,
+      "line_end": 11,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "USD",
+      "status": "found",
+      "source_quote": "USD",
+      "line_start": 10,
+      "line_end": 10
+    },
+    "start_date": {
+      "value": "2026-11-01",
+      "status": "found",
+      "source_quote": "November 1, 2026",
+      "line_start": 8,
+      "line_end": 8
+    },
+    "term_months": {
+      "value": "12",
+      "status": "found",
+      "source_quote": "12 months",
+      "line_start": 9,
+      "line_end": 9
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": "auto_renew",
+      "status": "found",
+      "source_quote": "This Order Form will automatically renew for successive twelve (12) month periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the then-current term.",
+      "line_start": 13,
+      "line_end": 13,
+      "renewal_period_months": 12
+    },
+    "notice_period_days": {
+      "value": "30",
+      "status": "found",
+      "source_quote": "thirty (30) days",
+      "line_start": 13,
+      "line_end": 13
+    },
+    "payment_terms": {
+      "value": "Net 45",
+      "status": "found",
+      "source_quote": "Net 45",
+      "line_start": 14,
+      "line_end": 14
+    }
+  }
+}

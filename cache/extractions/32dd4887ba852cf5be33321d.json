@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC011",
+  "document_sha256": "fac5374cfd1bc738e8667a2a8ad391220f544a93c8f4e3344dcedfc81f199ed3",
+  "text_sha256": "05f3cc6ed2cbed73a0946e950485a3788ffcc69b834f0abb0ff4620f46b60fe5",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] KABOOM ORDER FORM | Quote No. Q-26-0587 Order Form No. OF-2026-078\n[2] Customer | Brightcart Retail Holdings | Provider | Kaboom Software, Inc.\n[3] Address | 2100 Commerce Point, Columbus, OH 43215, USA | Address | 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA\n[4] Contact | Celeste Navarro, Director of Store Operations | Contact | Daniel Okonkwo-Reyes, VP Sales\n[5] Order Summary\n[6] Start Date | Term | Currency | Total Contract Value\n[7] September 1, 2026 | 24 months | USD | USD 68,500.00\n[8] Pricing\n[9] Item | Annual Fees (USD) | Total\n[10] Year 1 | Year 2\n[11] Platform subscription | 25,000.00 | 25,000.00 | 50,000.00\n[12] Implementation services (one-time) | 22,000.00 | - | 22,000.00\n[13] Subtotal | 47,000.00 | 25,000.00 | 72,000.00\n[14] Launch discount* | -3,500.00 | - | -3,500.00\n[15] TOTAL | 43,500.00 | 25,000.00 | 68,500.00\n[16] * Launch discount applies to the one-time implementation fee only. Fees exclusive of applicable taxes.\n[17] Terms\n[18] Renewal | Auto-renews for successive 12-month terms unless either party gives forty-five (45) days' written notice before term end.\n[19] Payment | Net 60 from date of invoice.\n[20] CUSTOMER: Brightcart Retail Holdings KABOOM SOFTWARE, INC.\n[21] Authorized Signatory Authorized Signatory\n[22] Signature: /s/ Celeste Navarro Signature: /s/ Daniel Okonkwo-Reyes\n[23] Name: Celeste Navarro Name: Daniel Okonkwo-Reyes\n[24] Title: Director of Store Operations Title: VP Sales\n[25] Date: August 28, 2026 Date: August 28, 2026",
+  "raw_response": {
+    "content": "{\"order_form_number\":{\"value\":\"OF-2026-078\",\"status\":\"found\",\"source_quote\":\"OF-2026-078\",\"line_start\":1,\"line_end\":1},\"customer_name\":{\"value\":\"Brightcart Retail Holdings\",\"status\":\"found\",\"source_quote\":\"Brightcart Retail Holdings\",\"line_start\":2,\"line_end\":2},\"provider_name\":{\"value\":\"Kaboom Software, Inc.\",\"status\":\"found\",\"source_quote\":\"Kaboom Software, Inc.\",\"line_start\":2,\"line_end\":2},\"customer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"customer_signer_name\":{\"value\":\"Celeste Navarro\",\"status\":\"found\",\"source_quote\":\"Celeste Navarro\",\"line_start\":23,\"line_end\":23},\"customer_signer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"contract_value\":{\"value\":\"68500.00\",\"status\":\"found\",\"source_quote\":\"USD 68,500.00\",\"line_start\":7,\"line_end\":7,\"basis\":\"total\"},\"currency\":{\"value\":\"USD\",\"status\":\"found\",\"source_quote\":\"USD\",\"line_start\":7,\"line_end\":7},\"start_date\":{\"value\":\"2026-09-01\",\"status\":\"found\",\"source_quote\":\"September 1, 2026\",\"line_start\":7,\"line_end\":7},\"term_months\":{\"value\":\"24\",\"status\":\"found\",\"source_quote\":\"24 months\",\"line_start\":7,\"line_end\":7},\"end_date\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"renewal\":{\"value\":\"auto_renew\",\"status\":\"found\",\"source_quote\":\"Auto-renews for successive 12-month terms unless either party gives forty-five (45) days' written notice before term end.\",\"line_start\":18,\"line_end\":18,\"renewal_period_months\":12},\"notice_period_days\":{\"value\":\"45\",\"status\":\"found\",\"source_quote\":\"forty-five (45) days'\",\"line_start\":18,\"line_end\":18},\"payment_terms\":{\"value\":\"Net 60\",\"status\":\"found\",\"source_quote\":\"Net 60 from date of invoice.\",\"line_start\":19,\"line_end\":19}}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1060,
+      "output_tokens": 3578,
+      "total_tokens": 4638,
+      "input_token_details": {
+        "cache_read": 712
+      },
+      "output_token_details": {
+        "reasoning": 2997
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2026-078",
+      "status": "found",
+      "source_quote": "OF-2026-078",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "customer_name": {
+      "value": "Brightcart Retail Holdings",
+      "status": "found",
+      "source_quote": "Brightcart Retail Holdings",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Celeste Navarro",
+      "status": "found",
+      "source_quote": "Celeste Navarro",
+      "line_start": 23,
+      "line_end": 23
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": "68500.00",
+      "status": "found",
+      "source_quote": "USD 68,500.00",
+      "line_start": 7,
+      "line_end": 7,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "USD",
+      "status": "found",
+      "source_quote": "USD",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "start_date": {
+      "value": "2026-09-01",
+      "status": "found",
+      "source_quote": "September 1, 2026",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "term_months": {
+      "value": "24",
+      "status": "found",
+      "source_quote": "24 months",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": "auto_renew",
+      "status": "found",
+      "source_quote": "Auto-renews for successive 12-month terms unless either party gives forty-five (45) days' written notice before term end.",
+      "line_start": 18,
+      "line_end": 18,
+      "renewal_period_months": 12
+    },
+    "notice_period_days": {
+      "value": "45",
+      "status": "found",
+      "source_quote": "forty-five (45) days'",
+      "line_start": 18,
+      "line_end": 18
+    },
+    "payment_terms": {
+      "value": "Net 60",
+      "status": "found",
+      "source_quote": "Net 60 from date of invoice.",
+      "line_start": 19,
+      "line_end": 19
+    }
+  }
+}

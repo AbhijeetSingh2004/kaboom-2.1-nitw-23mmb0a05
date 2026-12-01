@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC004",
+  "document_sha256": "8c9d7f71afc01bbde371c95f90b57841f1d19a7a1b6ce997a6bc88f3abafd3b8",
+  "text_sha256": "df9a3fad2e0c822b68d5f79b4a1d2f716c5b25038c41a47f938cd02b65c068b7",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] ORDER FORM\n[2] Order Form No. OF-2026-062\n[3] This Order Form is entered into by and between Kaboom Software, Inc., a Delaware corporation with offices at\n[4] 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA (“Kaboom”), and Northwind Freight Logistics\n[5] Ltd. (“Customer”), and is effective as of July 8, 2026.\n[6] 1. Incorporation of Agreement. This Order Form is governed by and incorporates the terms of the Master\n[7] Subscription Agreement between the parties dated June 30, 2026 (the “Agreement”). Capitalised terms not\n[8] defined herein have the meanings given to them in the Agreement.\n[9] 2. Subscribed Services. Kaboom shall provide Customer with access to the Kaboom Workflow Automation\n[10] Platform – Operations Edition (the “Subscribed Services”) in accordance with the Agreement and the applicable\n[11] documentation.\n[12] 3. Subscription Term. The subscription shall commence on July 15, 2026 and shall continue for a period of\n[13] twelve (12) months (the “Subscription Term”).\n[14] 4. Fees. In consideration of the Subscribed Services, Customer shall pay Kaboom total fees of USD 60,000 for the\n[15] Subscription Term.\n[16] 5. Invoicing and Payment. Kaboom shall invoice Customer annually in advance. All undisputed amounts are due\n[17] and payable within thirty (30) days of the date of the applicable invoice.\n[18] 6. Renewal. Upon expiry of the Subscription Term, this Order Form shall automatically renew for successive\n[19] periods of twelve (12) months unless either party notifies the other in writing of its intention not to renew no later\n[20] than thirty (30) days prior to the expiry of the then-current term.\n[21] 7. Taxes. All fees are exclusive of taxes. Customer shall be responsible for all sales, use, value-added and similar\n[22] taxes, excluding taxes based on Kaboom’s net income.\n[23] 8. Limitation of Liability. Kaboom’s aggregate liability under this Order Form shall not exceed the fees paid by\n[24] Customer in the twelve (12) months preceding the event giving rise to the claim.\n[25] 9. Order of Precedence. In the event of any conflict between this Order Form and the Agreement, this Order\n[26] Form shall prevail solely with respect to the Subscribed Services ordered herein.\n[27] IN WITNESS WHEREOF, the parties have caused this Order Form to be executed by their duly authorized\n[28] representatives as of the date set out below.\n[29] CUSTOMER: Northwind Freight Logistics Ltd. KABOOM SOFTWARE, INC.\n[30] Authorized Signatory Authorized Signatory\n[31] Signature: /s/ Gareth Pryce Signature: /s/ Daniel Okonkwo-Reyes\n[32] Name: Gareth Pryce Name: Daniel Okonkwo-Reyes\n[33] Title: Operations Director Title: VP Sales\n[34] Date: July 8, 2026 Date: July 8, 2026\n[35] Kaboom Order Form – Confidential – Page 1 of 1",
+  "raw_response": {
+    "content": "{\n  \"order_form_number\": {\n    \"value\": \"OF-2026-062\",\n    \"status\": \"found\",\n    \"source_quote\": \"OF-2026-062\",\n    \"line_start\": 2,\n    \"line_end\": 2\n  },\n  \"customer_name\": {\n    \"value\": \"Northwind Freight Logistics Ltd.\",\n    \"status\": \"found\",\n    \"source_quote\": \"Northwind Freight Logistics Ltd.\",\n    \"line_start\": 29,\n    \"line_end\": 29\n  },\n  \"provider_name\": {\n    \"value\": \"Kaboom Software, Inc.\",\n    \"status\": \"found\",\n    \"source_quote\": \"Kaboom Software, Inc.\",\n    \"line_start\": 3,\n    \"line_end\": 3\n  },\n  \"customer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"customer_signer_name\": {\n    \"value\": \"Gareth Pryce\",\n    \"status\": \"found\",\n    \"source_quote\": \"Gareth Pryce\",\n    \"line_start\": 32,\n    \"line_end\": 32\n  },\n  \"customer_signer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"contract_value\": {\n    \"value\": \"60000\",\n    \"status\": \"found\",\n    \"source_quote\": \"total fees of USD 60,000 for the\\nSubscription Term.\",\n    \"line_start\": 14,\n    \"line_end\": 15,\n    \"basis\": \"total\"\n  },\n  \"currency\": {\n    \"value\": \"USD\",\n    \"status\": \"found\",\n    \"source_quote\": \"USD\",\n    \"line_start\": 14,\n    \"line_end\": 14\n  },\n  \"start_date\": {\n    \"value\": \"2026-07-15\",\n    \"status\": \"found\",\n    \"source_quote\": \"July 15, 2026\",\n    \"line_start\": 12,\n    \"line_end\": 12\n  },\n  \"term_months\": {\n    \"value\": \"12\",\n    \"status\": \"found\",\n    \"source_quote\": \"twelve (12) months\",\n    \"line_start\": 13,\n    \"line_end\": 13\n  },\n  \"end_date\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"renewal\": {\n    \"value\": \"auto_renew\",\n    \"status\": \"found\",\n    \"source_quote\": \"Upon expiry of the Subscription Term, this Order Form shall automatically renew for successive\\nperiods of twelve (12) months unless either party notifies the other in writing of its intention not to renew no later\\nthan thirty (30) days prior to the expiry of the then-current term.\",\n    \"line_start\": 18,\n    \"line_end\": 20,\n    \"renewal_period_months\": 12\n  },\n  \"notice_period_days\": {\n    \"value\": \"30\",\n    \"status\": \"found\",\n    \"source_quote\": \"thirty (30) days\",\n    \"line_start\": 20,\n    \"line_end\": 20\n  },\n  \"payment_terms\": {\n    \"value\": \"Net 30\",\n    \"status\": \"found\",\n    \"source_quote\": \"within thirty (30) days of the date of the applicable invoice\",\n    \"line_start\": 17,\n    \"line_end\": 17\n  }\n}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1237,
+      "output_tokens": 4828,
+      "total_tokens": 6065,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 3835
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2026-062",
+      "status": "found",
+      "source_quote": "OF-2026-062",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "customer_name": {
+      "value": "Northwind Freight Logistics Ltd.",
+      "status": "found",
+      "source_quote": "Northwind Freight Logistics Ltd.",
+      "line_start": 29,
+      "line_end": 29
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 3,
+      "line_end": 3
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Gareth Pryce",
+      "status": "found",
+      "source_quote": "Gareth Pryce",
+      "line_start": 32,
+      "line_end": 32
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": "60000",
+      "status": "found",
+      "source_quote": "total fees of USD 60,000 for the\nSubscription Term.",
+      "line_start": 14,
+      "line_end": 15,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "USD",
+      "status": "found",
+      "source_quote": "USD",
+      "line_start": 14,
+      "line_end": 14
+    },
+    "start_date": {
+      "value": "2026-07-15",
+      "status": "found",
+      "source_quote": "July 15, 2026",
+      "line_start": 12,
+      "line_end": 12
+    },
+    "term_months": {
+      "value": "12",
+      "status": "found",
+      "source_quote": "twelve (12) months",
+      "line_start": 13,
+      "line_end": 13
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": "auto_renew",
+      "status": "found",
+      "source_quote": "Upon expiry of the Subscription Term, this Order Form shall automatically renew for successive\nperiods of twelve (12) months unless either party notifies the other in writing of its intention not to renew no later\nthan thirty (30) days prior to the expiry of the then-current term.",
+      "line_start": 18,
+      "line_end": 20,
+      "renewal_period_months": 12
+    },
+    "notice_period_days": {
+      "value": "30",
+      "status": "found",
+      "source_quote": "thirty (30) days",
+      "line_start": 20,
+      "line_end": 20
+    },
+    "payment_terms": {
+      "value": "Net 30",
+      "status": "found",
+      "source_quote": "within thirty (30) days of the date of the applicable invoice",
+      "line_start": 17,
+      "line_end": 17
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC006",
+  "document_sha256": "8ac9e1c49063731b081d81785f8ed7daf263816a8a634cff2bd27f27d298ad6f",
+  "text_sha256": "04711ec6297c670f3dc5ecc0e63383531a01f44599ed5fea1012d6d6cfb1f0c3",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] KABOOM ORDER FORM | Quote No. Q-26-0412 Order Form No. OF-2026-017\n[2] Customer | Halvorsen Precision Manufacturing AS | Provider | Kaboom Software, Inc.\n[3] Address | Verkstedveien 12, 3616 Kongsberg, Norway | Address | 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA\n[4] Contact | Tomas Lindqvist, Director of Manufacturing Systems | Contact | Daniel Okonkwo-Reyes, VP Sales\n[5] Order Summary\n[6] Start Date | Term | Currency | Total Contract Value\n[7] March 1, 2026 | 36 months | EUR | EUR 96.000,00\n[8] Pricing\n[9] Item | Annual Fees (EUR) | Total\n[10] Year 1 | Year 2 | Year 3\n[11] Platform Licence | 30.000,00 | 30.000,00 | 30.000,00 | 90.000,00\n[12] Premium Support | 4.000,00 | 4.000,00 | 4.000,00 | 12.000,00\n[13] Subtotal | 34.000,00 | 34.000,00 | 34.000,00 | 102.000,00\n[14] Multi-year discount* | -6.000,00 | - | - | -6.000,00\n[15] TOTAL | 28.000,00 | 34.000,00 | 34.000,00 | 96.000,00\n[16] * Discount applied to Year 1 invoice only. All fees exclusive of VAT.\n[17] Terms\n[18] Renewal | Auto-renews for successive 12-month terms unless either party gives ninety (90) days' written notice before term end.\n[19] Payment | Net 30 from date of invoice.\n[20] CUSTOMER: Halvorsen Precision Manufacturing AS KABOOM SOFTWARE, INC.\n[21] Authorized Signatory Authorized Signatory\n[22] Signature: /s/ Tomas Lindqvist Signature: /s/ Daniel Okonkwo-Reyes\n[23] Name: Tomas Lindqvist Name: Daniel Okonkwo-Reyes\n[24] Title: Director of Manufacturing Systems Title: VP Sales\n[25] Date: February 20, 2026 Date: February 20, 2026",
+  "raw_response": {
+    "content": "{\n  \"order_form_number\": {\n    \"value\": \"OF-2026-017\",\n    \"status\": \"found\",\n    \"source_quote\": \"Order Form No. OF-2026-017\",\n    \"line_start\": 1,\n    \"line_end\": 1\n  },\n  \"customer_name\": {\n    \"value\": \"Halvorsen Precision Manufacturing AS\",\n    \"status\": \"found\",\n    \"source_quote\": \"Halvorsen Precision Manufacturing AS\",\n    \"line_start\": 2,\n    \"line_end\": 2\n  },\n  \"provider_name\": {\n    \"value\": \"Kaboom Software, Inc.\",\n    \"status\": \"found\",\n    \"source_quote\": \"Kaboom Software, Inc.\",\n    \"line_start\": 2,\n    \"line_end\": 2\n  },\n  \"customer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"customer_signer_name\": {\n    \"value\": \"Tomas Lindqvist\",\n    \"status\": \"found\",\n    \"source_quote\": \"Tomas Lindqvist\",\n    \"line_start\": 23,\n    \"line_end\": 23\n  },\n  \"customer_signer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"contract_value\": {\n    \"value\": \"96000\",\n    \"status\": \"found\",\n    \"source_quote\": \"EUR 96.000,00\",\n    \"line_start\": 7,\n    \"line_end\": 7,\n    \"basis\": \"total\"\n  },\n  \"currency\": {\n    \"value\": \"EUR\",\n    \"status\": \"found\",\n    \"source_quote\": \"EUR\",\n    \"line_start\": 7,\n    \"line_end\": 7\n  },\n  \"start_date\": {\n    \"value\": \"2026-03-01\",\n    \"status\": \"found\",\n    \"source_quote\": \"March 1, 2026\",\n    \"line_start\": 7,\n    \"line_end\": 7\n  },\n  \"term_months\": {\n    \"value\": \"36\",\n    \"status\": \"found\",\n    \"source_quote\": \"36 months\",\n    \"line_start\": 7,\n    \"line_end\": 7\n  },\n  \"end_date\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"renewal\": {\n    \"value\": \"auto_renew\",\n    \"status\": \"found\",\n    \"source_quote\": \"Auto-renews for successive 12-month terms unless either party gives ninety (90) days' written notice before term end.\",\n    \"line_start\": 18,\n    \"line_end\": 18,\n    \"renewal_period_months\": 12\n  },\n  \"notice_period_days\": {\n    \"value\": \"90\",\n    \"status\": \"found\",\n    \"source_quote\": \"ninety (90) days'\",\n    \"line_start\": 18,\n    \"line_end\": 18\n  },\n  \"payment_terms\": {\n    \"value\": \"Net 30\",\n    \"status\": \"found\",\n    \"source_quote\": \"Net 30 from date of invoice.\",\n    \"line_start\": 19,\n    \"line_end\": 19\n  }\n}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1114,
+      "output_tokens": 2952,
+      "total_tokens": 4066,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 2012
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2026-017",
+      "status": "found",
+      "source_quote": "Order Form No. OF-2026-017",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "customer_name": {
+      "value": "Halvorsen Precision Manufacturing AS",
+      "status": "found",
+      "source_quote": "Halvorsen Precision Manufacturing AS",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Tomas Lindqvist",
+      "status": "found",
+      "source_quote": "Tomas Lindqvist",
+      "line_start": 23,
+      "line_end": 23
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": "96000",
+      "status": "found",
+      "source_quote": "EUR 96.000,00",
+      "line_start": 7,
+      "line_end": 7,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "EUR",
+      "status": "found",
+      "source_quote": "EUR",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "start_date": {
+      "value": "2026-03-01",
+      "status": "found",
+      "source_quote": "March 1, 2026",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "term_months": {
+      "value": "36",
+      "status": "found",
+      "source_quote": "36 months",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": "auto_renew",
+      "status": "found",
+      "source_quote": "Auto-renews for successive 12-month terms unless either party gives ninety (90) days' written notice before term end.",
+      "line_start": 18,
+      "line_end": 18,
+      "renewal_period_months": 12
+    },
+    "notice_period_days": {
+      "value": "90",
+      "status": "found",
+      "source_quote": "ninety (90) days'",
+      "line_start": 18,
+      "line_end": 18
+    },
+    "payment_terms": {
+      "value": "Net 30",
+      "status": "found",
+      "source_quote": "Net 30 from date of invoice.",
+      "line_start": 19,
+      "line_end": 19
+    }
+  }
+}

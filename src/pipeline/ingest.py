@@ -12,6 +12,8 @@ Nothing here knows about specific templates. The rules are generic:
 In a table row, cells are joined with " | ".
 """
 
+import json
+
 import hashlib
 import statistics
 from pathlib import Path
@@ -36,6 +38,7 @@ from .config import (
     POPPLER_PATH,
     SUPPORTED_EXTENSIONS,
     TESSERACT_CMD,
+    TEXT_CACHE_DIR,
 )
 
 CELL_SEPARATOR = " | "
@@ -60,9 +63,14 @@ def list_documents(folder: str | Path = DOCUMENTS_DIR) -> list[Path]:
     )
 
 
-def read_document(file_path: str | Path) -> dict:
+def read_document(file_path: str | Path, use_cache: bool = True) -> dict:
     """
     Read a DOCX or PDF document.
+
+    The result is cached in cache/text/<sha256>.json. OCR output differs between
+    Tesseract versions, so the cache makes every machine (and every re-run) see
+    exactly the same numbered lines, which the cached LLM answers refer to.
+    Use use_cache=False to force a fresh read.
 
     Returns:
         {
@@ -75,6 +83,7 @@ def read_document(file_path: str | Path) -> dict:
                      "source": "pdf_text", "ocr_confidence": None}, ...],
           "ocr_mean_confidence": None,      # mean over OCR lines (0-100), if any
           "warnings": [...],
+          "from_text_cache": False,
         }
     """
     file_path = Path(file_path)
@@ -85,18 +94,30 @@ def read_document(file_path: str | Path) -> dict:
         )
 
     extension = file_path.suffix.lower()
-    warnings = []
 
-    if extension == ".docx":
-        raw_lines = read_docx(file_path)
-
-    elif extension == ".pdf":
-        raw_lines, warnings = read_pdf(file_path)
-
-    else:
+    if extension not in SUPPORTED_EXTENSIONS:
         raise ValueError(
             f"Unsupported file type: {extension} (expected .pdf or .docx)"
         )
+
+    sha256 = file_sha256(file_path)
+    identity = {
+        "doc_id": file_path.stem,
+        "file_name": file_path.name,
+        "file_path": str(file_path),
+        "sha256": sha256,
+    }
+
+    cache_file = TEXT_CACHE_DIR / f"{sha256}.json"
+    if use_cache and cache_file.exists():
+        cached = json.loads(cache_file.read_text(encoding="utf-8"))
+        return {**identity, **cached, "from_text_cache": True}
+
+    warnings = []
+    if extension == ".docx":
+        raw_lines = read_docx(file_path)
+    else:
+        raw_lines, warnings = read_pdf(file_path)
 
     lines = _number_lines(raw_lines)
 
@@ -108,11 +129,7 @@ def read_document(file_path: str | Path) -> dict:
         if line["source"] == "ocr"
     ]
 
-    return {
-        "doc_id": file_path.stem,
-        "file_name": file_path.name,
-        "file_path": str(file_path),
-        "sha256": file_sha256(file_path),
+    content = {
         "readers": sorted({line["source"] for line in lines}),
         "lines": lines,
         "ocr_mean_confidence": (
@@ -120,6 +137,12 @@ def read_document(file_path: str | Path) -> dict:
         ),
         "warnings": warnings,
     }
+
+    if use_cache:
+        TEXT_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cache_file.write_text(json.dumps(content, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    return {**identity, **content, "from_text_cache": False}
 
 
 def numbered_text(document: dict) -> str:

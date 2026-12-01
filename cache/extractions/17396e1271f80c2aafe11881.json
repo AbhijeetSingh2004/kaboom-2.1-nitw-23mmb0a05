@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC012",
+  "document_sha256": "b485ddb460b750e18fb556867f22a8432dc887d302b146f2e987ba15b6d48a8c",
+  "text_sha256": "e28d3bfa6e313f4160e04e663ff5e122ab23de2d45168bdae98b458fec302ee0",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] ORDER FORM | RECEIVED\n[2] KABOOM\n[3] Form KB-OF-7 (rev. 03/2023) | | 12 DEC 2024\n[4] Order Form No.: OF-2024-208\n[5] Provider: Kaboom Software, Inc., 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA\n[6] A- CUSTOMER | iF\n[7] \"CUSTOMER LEGAL NAME\n[8] Calder Ridge Health Network\n[9] REGISTERED ADDRESS\n[10] | Calder Ridge House, 5 Fellgate Road, Harrogate HGl 2AB, United Kingdom\n[11] CONTACT NAME | TITLE\n[12] |\n[13] |Felicity Amadi | Chief er ceceeencoost Officer\n[14] \"SECTION B - SUBSCRIPTION | 7] | =\n[15] :\n[16] PRODUCT\n[17] Kaboom Workflow Automation. Platform - Patient Intake Edition\n[18] START DATE (DD/MM/YYYY) | TERM (MONTHS) | END DATE (OD/MM/YYYY)\n[19] 01/01/2025 | 24 | | Beet\n[20] anerns\n[21] CURRENCY | TOTAL CONTRACT VALUE\n[22] GBP | 150,000.00\n[23] _ SECTION D - RENEWAL | > | |\n[24] Auto-renews for successive 12-month periods 0 Does at aut o-renew\n[25] | NOTICE OF NON-RENEWAL (DAYS BEFORE END OF TERM)\n[26] | 60\n[27] =f\n[28] SECTION E - PAYMENT | I | J\n[29] —____——\n[30] CJ Net 15 | Net30 () Net45 C Net 60\n[31] SECTION F —- AUTHORISED SIGNATURES\n[32] CUSTOMER: Calder Ridge Health Network | KABOOM SOFTWARE, INC.\n[33] Authorized Signatory | Authorized Signatory\n[34] Signature: /s/ Felicity Amadi | Signature: /s/ Daniel Okonkwo-Reyes\n[35] Name: Felicity Amadi | Name: Daniel Okonkwo-Reyes\n[36] Title: Chief Information Officer | Title: VP Sales\n[37] Date: December 10, 2024 | Date: December 10, 2024\n[38] This Order Form is subject to the Kaboom Master Subscription Agreement. Form KB-OF-T7.",
+  "raw_response": {
+    "content": "{\n  \"order_form_number\": {\n    \"value\": \"OF-2024-208\",\n    \"status\": \"found\",\n    \"source_quote\": \"OF-2024-208\",\n    \"line_start\": 4,\n    \"line_end\": 4\n  },\n  \"customer_name\": {\n    \"value\": \"Calder Ridge Health Network\",\n    \"status\": \"found\",\n    \"source_quote\": \"Calder Ridge Health Network\",\n    \"line_start\": 8,\n    \"line_end\": 8\n  },\n  \"provider_name\": {\n    \"value\": \"Kaboom Software, Inc.\",\n    \"status\": \"found\",\n    \"source_quote\": \"Kaboom Software, Inc.\",\n    \"line_start\": 5,\n    \"line_end\": 5\n  },\n  \"customer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"customer_signer_name\": {\n    \"value\": \"Felicity Amadi\",\n    \"status\": \"found\",\n    \"source_quote\": \"Felicity Amadi\",\n    \"line_start\": 35,\n    \"line_end\": 35\n  },\n  \"customer_signer_email\": {\n    \"value\": null,\n    \"status\": \"not_found\",\n    \"source_quote\": null,\n    \"line_start\": null,\n    \"line_end\": null\n  },\n  \"contract_value\": {\n    \"value\": \"150000.00\",\n    \"status\": \"found\",\n    \"source_quote\": \"150,000.00\",\n    \"line_start\": 22,\n    \"line_end\": 22,\n    \"basis\": \"total\"\n  },\n  \"currency\": {\n    \"value\": \"GBP\",\n    \"status\": \"found\",\n    \"source_quote\": \"GBP\",\n    \"line_start\": 22,\n    \"line_end\": 22\n  },\n  \"start_date\": {\n    \"value\": \"2025-01-01\",\n    \"status\": \"found\",\n    \"source_quote\": \"01/01/2025\",\n    \"line_start\": 19,\n    \"line_end\": 19\n  },\n  \"term_months\": {\n    \"value\": \"24\",\n    \"status\": \"found\",\n    \"source_quote\": \"24\",\n    \"line_start\": 19,\n    \"line_end\": 19\n  },\n  \"end_date\": {\n    \"value\": null,\n    \"status\": \"unreadable\",\n    \"source_quote\": \"Beet\",\n    \"line_start\": 19,\n    \"line_end\": 19\n  },\n  \"renewal\": {\n    \"value\": null,\n    \"status\": \"ambiguous\",\n    \"source_quote\": \"Auto-renews for successive 12-month periods 0 Does at aut o-renew\",\n    \"line_start\": 24,\n    \"line_end\": 24,\n    \"renewal_period_months\": null\n  },\n  \"notice_period_days\": {\n    \"value\": \"60\",\n    \"status\": \"found\",\n    \"source_quote\": \"60\",\n    \"line_start\": 26,\n    \"line_end\": 26\n  },\n  \"payment_terms\": {\n    \"value\": null,\n    \"status\": \"ambiguous\",\n    \"source_quote\": \"CJ Net 15 | Net30 () Net45 C Net 60\",\n    \"line_start\": 30,\n    \"line_end\": 30\n  }\n}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1075,
+      "output_tokens": 5668,
+      "total_tokens": 6743,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 4727
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2024-208",
+      "status": "found",
+      "source_quote": "OF-2024-208",
+      "line_start": 4,
+      "line_end": 4
+    },
+    "customer_name": {
+      "value": "Calder Ridge Health Network",
+      "status": "found",
+      "source_quote": "Calder Ridge Health Network",
+      "line_start": 8,
+      "line_end": 8
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Kaboom Software, Inc.",
+      "line_start": 5,
+      "line_end": 5
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Felicity Amadi",
+      "status": "found",
+      "source_quote": "Felicity Amadi",
+      "line_start": 35,
+      "line_end": 35
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": "150000.00",
+      "status": "found",
+      "source_quote": "150,000.00",
+      "line_start": 22,
+      "line_end": 22,
+      "basis": "total"
+    },
+    "currency": {
+      "value": "GBP",
+      "status": "found",
+      "source_quote": "GBP",
+      "line_start": 22,
+      "line_end": 22
+    },
+    "start_date": {
+      "value": "2025-01-01",
+      "status": "found",
+      "source_quote": "01/01/2025",
+      "line_start": 19,
+      "line_end": 19
+    },
+    "term_months": {
+      "value": "24",
+      "status": "found",
+      "source_quote": "24",
+      "line_start": 19,
+      "line_end": 19
+    },
+    "end_date": {
+      "value": null,
+      "status": "unreadable",
+      "source_quote": "Beet",
+      "line_start": 19,
+      "line_end": 19
+    },
+    "renewal": {
+      "value": null,
+      "status": "ambiguous",
+      "source_quote": "Auto-renews for successive 12-month periods 0 Does at aut o-renew",
+      "line_start": 24,
+      "line_end": 24,
+      "renewal_period_months": null
+    },
+    "notice_period_days": {
+      "value": "60",
+      "status": "found",
+      "source_quote": "60",
+      "line_start": 26,
+      "line_end": 26
+    },
+    "payment_terms": {
+      "value": null,
+      "status": "ambiguous",
+      "source_quote": "CJ Net 15 | Net30 () Net45 C Net 60",
+      "line_start": 30,
+      "line_end": 30
+    }
+  }
+}

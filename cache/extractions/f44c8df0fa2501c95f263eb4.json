@@ -1,0 +1,125 @@
+{
+  "doc_id": "DOC009",
+  "document_sha256": "7231496178d927fefdb5f8b31e4c0cdec1e38e8dcef8e6dfdecc78d019277dbc",
+  "text_sha256": "94830045aefd96ff77ee7456b5d544ffdbaaae41373df4bdd8f3f07ae53135c5",
+  "prompt_version": "extraction-v1",
+  "model": "gemini-3.5-flash",
+  "document_text": "[1] KABOOM ORDER FORM | Quote No. Q-25-0233 Order Form No. OF-2025-047\n[2] Customer | Pellmore Assurance Ltd. | Provider | Kaboom Software, Inc.\n[3] Address | 40 Ledger Row, Hartford, CT 06103, USA | Address | 1200 Meridian Works Lane, Suite 400, Austin, TX 78701, USA\n[4] Contact | Nathaniel Osei, Chief Risk Officer | Contact | Daniel Okonkwo-Reyes, VP Sales\n[5] Order Summary\n[6] Start Date | Term | Currency | Total Contract Value\n[7] June 1, 2025 | 24 months | USD | USD 72,000.00\n[8] Pricing\n[9] Item | Annual Fees (USD) | Total\n[10] Year 1 | Year 2\n[11] Annual subscription | 38,000.00 | 38,000.00 | 76,000.00\n[12] Subtotal | 38,000.00 | 38,000.00 | 76,000.00\n[13] Discount | 0.00 | 0.00 | 0.00\n[14] TOTAL | 38,000.00 | 38,000.00 | 76,000.00\n[15] Prices in USD, exclusive of applicable taxes.\n[16] Terms\n[17] Renewal | Auto-renews for successive 12-month terms unless either party gives thirty (30) days' written notice before term end.\n[18] Payment | Net 45 from date of invoice.\n[19] CUSTOMER: Pellmore Assurance Ltd. KABOOM SOFTWARE, INC.\n[20] Authorized Signatory Authorized Signatory\n[21] Signature: /s/ Nathaniel Osei Signature: /s/ Daniel Okonkwo-Reyes\n[22] Name: Nathaniel Osei Name: Daniel Okonkwo-Reyes\n[23] Title: Chief Risk Officer Title: VP Sales\n[24] Date: May 26, 2025 Date: May 26, 2025",
+  "raw_response": {
+    "content": "{\"order_form_number\":{\"value\":\"OF-2025-047\",\"status\":\"found\",\"source_quote\":\"KABOOM ORDER FORM | Quote No. Q-25-0233 Order Form No. OF-2025-047\",\"line_start\":1,\"line_end\":1},\"customer_name\":{\"value\":\"Pellmore Assurance Ltd.\",\"status\":\"found\",\"source_quote\":\"Customer | Pellmore Assurance Ltd. | Provider | Kaboom Software, Inc.\",\"line_start\":2,\"line_end\":2},\"provider_name\":{\"value\":\"Kaboom Software, Inc.\",\"status\":\"found\",\"source_quote\":\"Customer | Pellmore Assurance Ltd. | Provider | Kaboom Software, Inc.\",\"line_start\":2,\"line_end\":2},\"customer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"customer_signer_name\":{\"value\":\"Nathaniel Osei\",\"status\":\"found\",\"source_quote\":\"Name: Nathaniel Osei Name: Daniel Okonkwo-Reyes\",\"line_start\":22,\"line_end\":22},\"customer_signer_email\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"contract_value\":{\"value\":null,\"status\":\"ambiguous\",\"source_quote\":\"June 1, 2025 | 24 months | USD | USD 72,000.00 Pricing Item | Annual Fees (USD) | Total Year 1 | Year 2 Annual subscription | 38,000.00 | 38,000.00 | 76,000.00 Subtotal | 38,000.00 | 38,000.00 | 76,000.00 Discount | 0.00 | 0.00 | 0.00 TOTAL | 38,000.00 | 38,000.00 | 76,000.00\",\"line_start\":7,\"line_end\":14,\"basis\":null},\"currency\":{\"value\":\"USD\",\"status\":\"found\",\"source_quote\":\"June 1, 2025 | 24 months | USD | USD 72,000.00\",\"line_start\":7,\"line_end\":7},\"start_date\":{\"value\":\"2025-06-01\",\"status\":\"found\",\"source_quote\":\"June 1, 2025 | 24 months | USD | USD 72,000.00\",\"line_start\":7,\"line_end\":7},\"term_months\":{\"value\":\"24\",\"status\":\"found\",\"source_quote\":\"June 1, 2025 | 24 months | USD | USD 72,000.00\",\"line_start\":7,\"line_end\":7},\"end_date\":{\"value\":null,\"status\":\"not_found\",\"source_quote\":null,\"line_start\":null,\"line_end\":null},\"renewal\":{\"value\":\"auto_renew\",\"status\":\"found\",\"source_quote\":\"Renewal | Auto-renews for successive 12-month terms unless either party gives thirty (30) days' written notice before term end.\",\"line_start\":17,\"line_end\":17,\"renewal_period_months\":12},\"notice_period_days\":{\"value\":\"30\",\"status\":\"found\",\"source_quote\":\"Renewal | Auto-renews for successive 12-month terms unless either party gives thirty (30) days' written notice before term end.\",\"line_start\":17,\"line_end\":17},\"payment_terms\":{\"value\":\"Net 45\",\"status\":\"found\",\"source_quote\":\"Payment | Net 45 from date of invoice.\",\"line_start\":18,\"line_end\":18}}",
+    "tool_calls": [],
+    "usage": {
+      "input_tokens": 1007,
+      "output_tokens": 6172,
+      "total_tokens": 7179,
+      "input_token_details": {
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "reasoning": 5287
+      }
+    }
+  },
+  "extraction": {
+    "order_form_number": {
+      "value": "OF-2025-047",
+      "status": "found",
+      "source_quote": "KABOOM ORDER FORM | Quote No. Q-25-0233 Order Form No. OF-2025-047",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "customer_name": {
+      "value": "Pellmore Assurance Ltd.",
+      "status": "found",
+      "source_quote": "Customer | Pellmore Assurance Ltd. | Provider | Kaboom Software, Inc.",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "provider_name": {
+      "value": "Kaboom Software, Inc.",
+      "status": "found",
+      "source_quote": "Customer | Pellmore Assurance Ltd. | Provider | Kaboom Software, Inc.",
+      "line_start": 2,
+      "line_end": 2
+    },
+    "customer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "customer_signer_name": {
+      "value": "Nathaniel Osei",
+      "status": "found",
+      "source_quote": "Name: Nathaniel Osei Name: Daniel Okonkwo-Reyes",
+      "line_start": 22,
+      "line_end": 22
+    },
+    "customer_signer_email": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "contract_value": {
+      "value": null,
+      "status": "ambiguous",
+      "source_quote": "June 1, 2025 | 24 months | USD | USD 72,000.00 Pricing Item | Annual Fees (USD) | Total Year 1 | Year 2 Annual subscription | 38,000.00 | 38,000.00 | 76,000.00 Subtotal | 38,000.00 | 38,000.00 | 76,000.00 Discount | 0.00 | 0.00 | 0.00 TOTAL | 38,000.00 | 38,000.00 | 76,000.00",
+      "line_start": 7,
+      "line_end": 14,
+      "basis": null
+    },
+    "currency": {
+      "value": "USD",
+      "status": "found",
+      "source_quote": "June 1, 2025 | 24 months | USD | USD 72,000.00",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "start_date": {
+      "value": "2025-06-01",
+      "status": "found",
+      "source_quote": "June 1, 2025 | 24 months | USD | USD 72,000.00",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "term_months": {
+      "value": "24",
+      "status": "found",
+      "source_quote": "June 1, 2025 | 24 months | USD | USD 72,000.00",
+      "line_start": 7,
+      "line_end": 7
+    },
+    "end_date": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "renewal": {
+      "value": "auto_renew",
+      "status": "found",
+      "source_quote": "Renewal | Auto-renews for successive 12-month terms unless either party gives thirty (30) days' written notice before term end.",
+      "line_start": 17,
+      "line_end": 17,
+      "renewal_period_months": 12
+    },
+    "notice_period_days": {
+      "value": "30",
+      "status": "found",
+      "source_quote": "Renewal | Auto-renews for successive 12-month terms unless either party gives thirty (30) days' written notice before term end.",
+      "line_start": 17,
+      "line_end": 17
+    },
+    "payment_terms": {
+      "value": "Net 45",
+      "status": "found",
+      "source_quote": "Payment | Net 45 from date of invoice.",
+      "line_start": 18,
+      "line_end": 18
+    }
+  }
+}
