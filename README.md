@@ -6,7 +6,9 @@
 
 ## Demo video
 
-TODO: [link to the 2 to 3 minute recording]
+
+
+[Watch the demo](https://www.loom.com/share/0f325d8e485d462f92faa7966aae1d0e)
 
 ## Setup
 
