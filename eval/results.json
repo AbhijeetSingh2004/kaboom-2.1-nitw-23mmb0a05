@@ -1,0 +1,1025 @@
+{
+  "summary": {
+    "documents": 12,
+    "action": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "account": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "fields": {
+      "correct": 96,
+      "total": 96,
+      "rate": 1.0
+    },
+    "field_values": {
+      "correct": 85,
+      "total": 85,
+      "rate": 1.0
+    },
+    "flag_recall": {
+      "correct": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "flag_precision": {
+      "correct": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "incorrect_auto_links": {
+      "correct": 0,
+      "total": 9,
+      "rate": 0.0
+    },
+    "sent_to_human": {
+      "correct": 7,
+      "total": 12,
+      "rate": 0.583
+    }
+  },
+  "per_field": {
+    "buyer_name": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "contract_value": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "currency": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "start_date": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "term_months": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "renewal_type": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "renewal_notice_days": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "payment_terms": {
+      "correct": 12,
+      "total": 12,
+      "rate": 1.0
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "DOC001",
+      "challenge": "clean",
+      "expected_action": "link",
+      "got_action": "link",
+      "action_ok": true,
+      "expected_account": "ACC001",
+      "got_account": "ACC001",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Northwind Logistics Group",
+          "got_status": "valid",
+          "got_value": "Northwind Logistics Group",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 120000,
+          "got_status": "valid",
+          "got_value": 120000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-01-01",
+          "got_status": "valid",
+          "got_value": "2026-01-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 36,
+          "got_status": "valid",
+          "got_value": 36,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 60,
+          "got_status": "valid",
+          "got_value": 60,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC002",
+      "challenge": "legal_suffix_variation",
+      "expected_action": "link",
+      "got_action": "link",
+      "action_ok": true,
+      "expected_account": "ACC007",
+      "got_account": "ACC007",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Ember Coast Energy, L.L.C.",
+          "got_status": "valid",
+          "got_value": "Ember Coast Energy, L.L.C.",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 88000,
+          "got_status": "valid",
+          "got_value": 88000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-04-15",
+          "got_status": "valid",
+          "got_value": "2026-04-15",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 30,
+          "got_status": "valid",
+          "got_value": 30,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC003",
+      "challenge": "name_typo",
+      "expected_action": "link",
+      "got_action": "link",
+      "action_ok": true,
+      "expected_account": "ACC008",
+      "got_account": "ACC008",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Kestral & Finch Foods",
+          "got_status": "valid",
+          "got_value": "Kestral & Finch Foods",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 42000,
+          "got_status": "valid",
+          "got_value": 42000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2025-10-01",
+          "got_status": "valid",
+          "got_value": "2025-10-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 30,
+          "got_status": "valid",
+          "got_value": 30,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC004",
+      "challenge": "ambiguous_account_match",
+      "expected_action": "needs_review",
+      "got_action": "needs_review",
+      "action_ok": true,
+      "expected_account": null,
+      "got_account": null,
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Northwind Freight Logistics Ltd.",
+          "got_status": "valid",
+          "got_value": "Northwind Freight Logistics Ltd.",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 60000,
+          "got_status": "valid",
+          "got_value": 60000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-07-15",
+          "got_status": "valid",
+          "got_value": "2026-07-15",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 12,
+          "got_status": "valid",
+          "got_value": 12,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 30,
+          "got_status": "valid",
+          "got_value": 30,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC005",
+      "challenge": "unknown_company",
+      "expected_action": "no_match",
+      "got_action": "no_match",
+      "action_ok": true,
+      "expected_account": null,
+      "got_account": null,
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Quillfeather Analytics Ltd",
+          "got_status": "valid",
+          "got_value": "Quillfeather Analytics Ltd",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 30000,
+          "got_status": "valid",
+          "got_value": 30000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-11-01",
+          "got_status": "valid",
+          "got_value": "2026-11-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 12,
+          "got_status": "valid",
+          "got_value": 12,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 30,
+          "got_status": "valid",
+          "got_value": 30,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 45",
+          "got_status": "valid",
+          "got_value": "Net 45",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC006",
+      "challenge": "complex_pricing_table",
+      "expected_action": "link",
+      "got_action": "link",
+      "action_ok": true,
+      "expected_account": "ACC003",
+      "got_account": "ACC003",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Halvorsen Precision Manufacturing AS",
+          "got_status": "valid",
+          "got_value": "Halvorsen Precision Manufacturing AS",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 96000,
+          "got_status": "valid",
+          "got_value": 96000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "EUR",
+          "got_status": "valid",
+          "got_value": "EUR",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-03-01",
+          "got_status": "valid",
+          "got_value": "2026-03-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 36,
+          "got_status": "valid",
+          "got_value": 36,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 90,
+          "got_status": "valid",
+          "got_value": 90,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC007",
+      "challenge": "scanned_document",
+      "expected_action": "link_with_flags",
+      "got_action": "link_with_flags",
+      "action_ok": true,
+      "expected_account": "ACC004",
+      "got_account": "ACC004",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Calder Ridge Health Network",
+          "got_status": "valid",
+          "got_value": "Calder Ridge Health Network",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 150000,
+          "got_status": "valid",
+          "got_value": 150000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "GBP",
+          "got_status": "valid",
+          "got_value": "GBP",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2025-01-01",
+          "got_status": "valid",
+          "got_value": "2025-01-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": 60,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC008",
+      "challenge": "missing_payment_terms",
+      "expected_action": "link_with_flags",
+      "got_action": "link_with_flags",
+      "action_ok": true,
+      "expected_account": "ACC002",
+      "got_account": "ACC002",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Northwind Freight Solutions",
+          "got_status": "valid",
+          "got_value": "Northwind Freight Solutions",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 54000,
+          "got_status": "valid",
+          "got_value": 54000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-07-01",
+          "got_status": "valid",
+          "got_value": "2026-07-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 12,
+          "got_status": "valid",
+          "got_value": 12,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "no_auto_renew",
+          "got_status": "valid",
+          "got_value": "no_auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "not_applicable",
+          "expected_value": null,
+          "got_status": "not_applicable",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "missing",
+          "expected_value": null,
+          "got_status": "missing",
+          "got_value": null,
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC009",
+      "challenge": "conflicting_contract_values",
+      "expected_action": "link_with_flags",
+      "got_action": "link_with_flags",
+      "action_ok": true,
+      "expected_account": "ACC010",
+      "got_account": "ACC010",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Pellmore Assurance Ltd.",
+          "got_status": "valid",
+          "got_value": "Pellmore Assurance Ltd.",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2025-06-01",
+          "got_status": "valid",
+          "got_value": "2025-06-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 30,
+          "got_status": "valid",
+          "got_value": 30,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 45",
+          "got_status": "valid",
+          "got_value": "Net 45",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC010",
+      "challenge": "ambiguous_renewal_clause",
+      "expected_action": "link_with_flags",
+      "got_action": "link_with_flags",
+      "action_ok": true,
+      "expected_account": "ACC006",
+      "got_account": "ACC006",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Larkmont Mutual Financial",
+          "got_status": "valid",
+          "got_value": "Larkmont Mutual Financial",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 45000,
+          "got_status": "valid",
+          "got_value": 45000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-02-01",
+          "got_status": "valid",
+          "got_value": "2026-02-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 12,
+          "got_status": "valid",
+          "got_value": 12,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 30",
+          "got_status": "valid",
+          "got_value": "Net 30",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC011",
+      "challenge": "subscription_plus_implementation_with_discount",
+      "expected_action": "link_with_flags",
+      "got_action": "link_with_flags",
+      "action_ok": true,
+      "expected_account": "ACC005",
+      "got_account": "ACC005",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Brightcart Retail Holdings",
+          "got_status": "valid",
+          "got_value": "Brightcart Retail Holdings",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 68500,
+          "got_status": "valid",
+          "got_value": 68500.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "USD",
+          "got_status": "valid",
+          "got_value": "USD",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2026-09-01",
+          "got_status": "valid",
+          "got_value": "2026-09-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "valid",
+          "expected_value": "auto_renew",
+          "got_status": "valid",
+          "got_value": "auto_renew",
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "valid",
+          "expected_value": 45,
+          "got_status": "valid",
+          "got_value": 45,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "valid",
+          "expected_value": "Net 60",
+          "got_status": "valid",
+          "got_value": "Net 60",
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "doc_id": "DOC012",
+      "challenge": "duplicate_upload",
+      "expected_action": "no_action",
+      "got_action": "no_action",
+      "action_ok": true,
+      "expected_account": "ACC004",
+      "got_account": "ACC004",
+      "account_ok": true,
+      "crm_ok": true,
+      "fields": [
+        {
+          "field": "buyer_name",
+          "expected_status": "valid",
+          "expected_value": "Calder Ridge Health Network",
+          "got_status": "valid",
+          "got_value": "Calder Ridge Health Network",
+          "ok": true
+        },
+        {
+          "field": "contract_value",
+          "expected_status": "valid",
+          "expected_value": 150000,
+          "got_status": "valid",
+          "got_value": 150000.0,
+          "ok": true
+        },
+        {
+          "field": "currency",
+          "expected_status": "valid",
+          "expected_value": "GBP",
+          "got_status": "valid",
+          "got_value": "GBP",
+          "ok": true
+        },
+        {
+          "field": "start_date",
+          "expected_status": "valid",
+          "expected_value": "2025-01-01",
+          "got_status": "valid",
+          "got_value": "2025-01-01",
+          "ok": true
+        },
+        {
+          "field": "term_months",
+          "expected_status": "valid",
+          "expected_value": 24,
+          "got_status": "valid",
+          "got_value": 24,
+          "ok": true
+        },
+        {
+          "field": "renewal_type",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        },
+        {
+          "field": "renewal_notice_days",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": 60,
+          "ok": true
+        },
+        {
+          "field": "payment_terms",
+          "expected_status": "flagged",
+          "expected_value": null,
+          "got_status": "flagged",
+          "got_value": null,
+          "ok": true
+        }
+      ],
+      "mismatches": []
+    }
+  ]
+}
