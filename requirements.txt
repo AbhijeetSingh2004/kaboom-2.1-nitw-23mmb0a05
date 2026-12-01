@@ -17,3 +17,5 @@ typing_extensions==4.16.0
 pydantic
 langchain-core
 langchain-google-genai
+rapidfuzz
+pytest
