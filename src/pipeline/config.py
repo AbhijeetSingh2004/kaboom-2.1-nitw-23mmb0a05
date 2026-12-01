@@ -95,3 +95,7 @@ LEGAL_SUFFIXES = {
 FUZZY_MATCH_MIN_SCORE = 85    # name similarity (0-100) needed to match on the name alone...
 FUZZY_MIN_MARGIN = 10         # ...and it must be this far ahead of the next account
 FUZZY_REVIEW_MIN_SCORE = 60   # below this, an account is not even a candidate
+
+
+# --- CRM checks ----------------------------------------------------------------
+CRM_VALUE_TOLERANCE = 0.01    # contract total may differ from the opportunity by up to 1% (rounding)
