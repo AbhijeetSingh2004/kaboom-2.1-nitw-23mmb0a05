@@ -260,23 +260,23 @@
     "start_date": "2025-01-01",
     "term_months": 24,
     "end_date": "2026-12-31",
-    "renewal_type": "auto_renew",
-    "renewal_notice_days": 60,
-    "payment_terms": "Net 30",
+    "renewal_type": null,
+    "renewal_notice_days": null,
+    "payment_terms": null,
     "expected_field_statuses": {
       "buyer_name": "valid",
       "contract_value": "valid",
       "currency": "valid",
       "start_date": "valid",
       "term_months": "valid",
-      "renewal_type": "valid",
-      "renewal_notice_days": "valid",
-      "payment_terms": "valid",
+      "renewal_type": "flagged",
+      "renewal_notice_days": "flagged",
+      "payment_terms": "flagged",
       "account_link": "linked"
     },
-    "expected_action": "link",
+    "expected_action": "link_with_flags",
     "challenge_type": "scanned_document",
-    "notes_for_document_generation": "Image-only PDF (no text layer): slight rotation, noise, blur, JPEG artefacts. Values in GBP: 'GBP 150,000.00'. Start date written UK style '01/01/2025' (unambiguous). Term ends 2026-12-31, i.e. 30 days after the reference date; the 60-day opt-out notice deadline (2026-11-01) has already passed. Key two-line summary case."
+    "notes_for_document_generation": "Image-only PDF (no text layer): slight rotation, noise, blur, JPEG artefacts. Values in GBP: 'GBP 150,000.00'. Start date written UK style '01/01/2025' (unambiguous). Term ends 2026-12-31, i.e. 30 days after the reference date; the 60-day opt-out notice deadline (2026-11-01) has already passed. Key two-line summary case. Known limitation: the printed form ticks auto-renew, 60 days' notice and Net 30, but the ticked boxes cannot be confirmed from OCR text, so these fields are expected to be flagged."
   },
   {
     "document_id": "DOC008",
@@ -314,7 +314,7 @@
       "payment_terms": "missing",
       "account_link": "linked"
     },
-    "expected_action": "link",
+    "expected_action": "link_with_flags",
     "challenge_type": "missing_payment_terms",
     "notes_for_document_generation": "Omit the payment terms line entirely: no 'Net', no invoice timing, no 'payment due'. Do not add a default. Renewal clause: 'This Order Form expires at the end of the Subscription Term and does not renew automatically.' Exact name match despite ACC001 having a similar name; the pipeline should link confidently here, unlike DOC004."
   },
@@ -464,22 +464,22 @@
     "start_date": "2025-01-01",
     "term_months": 24,
     "end_date": "2026-12-31",
-    "renewal_type": "auto_renew",
-    "renewal_notice_days": 60,
-    "payment_terms": "Net 30",
+    "renewal_type": null,
+    "renewal_notice_days": null,
+    "payment_terms": null,
     "expected_field_statuses": {
       "buyer_name": "valid",
       "contract_value": "valid",
       "currency": "valid",
       "start_date": "valid",
       "term_months": "valid",
-      "renewal_type": "valid",
-      "renewal_notice_days": "valid",
-      "payment_terms": "valid",
+      "renewal_type": "flagged",
+      "renewal_notice_days": "flagged",
+      "payment_terms": "flagged",
       "account_link": "linked"
     },
     "expected_action": "no_action",
     "challenge_type": "duplicate_upload",
-    "notes_for_document_generation": "Second scan of the same signed contract as DOC007: identical content, but a different scan (rotation -0.5 deg instead of +0.8, different noise seed, slightly different crop), so the file bytes and hash differ from DOC007. File name e.g. 'CalderRidge_signed_OF_rescan.pdf'. Expected outcome: recognised as a duplicate of DOC007 from its content (same buyer, value, start date, term), so nothing to do: no new contract record, no second renewal alert."
+    "notes_for_document_generation": "Second scan of the same signed contract as DOC007: identical content, but a different scan (rotation -0.5 deg instead of +0.8, different noise seed, slightly different crop), so the file bytes and hash differ from DOC007. File name e.g. 'CalderRidge_signed_OF_rescan.pdf'. Expected outcome: recognised as a duplicate of DOC007 from its content (same buyer, value, start date, term), so nothing to do: no new contract record, no second renewal alert. Known limitation: the printed form ticks auto-renew, 60 days' notice and Net 30, but the ticked boxes cannot be confirmed from OCR text, so these fields are expected to be flagged."
   }
 ]

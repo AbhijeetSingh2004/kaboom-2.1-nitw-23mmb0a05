@@ -99,3 +99,12 @@ FUZZY_REVIEW_MIN_SCORE = 60   # below this, an account is not even a candidate
 
 # --- CRM checks ----------------------------------------------------------------
 CRM_VALUE_TOLERANCE = 0.01    # contract total may differ from the opportunity by up to 1% (rounding)
+
+# --- Decision ------------------------------------------------------------------
+# Key fields: if any of these is flagged or missing, a linked document becomes
+# 'link_with_flags' (a human checks those fields). Extra fields such as emails or
+# the printed end date are used as evidence but do not change the action.
+ACTION_FIELDS = (
+    "customer_name", "provider_name", "contract_value", "currency", "start_date",
+    "term_months", "renewal", "notice_period_days", "payment_terms",
+)

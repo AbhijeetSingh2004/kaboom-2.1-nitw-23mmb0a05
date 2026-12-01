@@ -176,3 +176,11 @@ def _extraction(**overrides):
     }
     fields.update(overrides)
     return fields
+
+
+
+def test_checkbox_payment_options_are_flagged():
+    doc = DOC[:6] + ["SECTION E - PAYMENT", "C1 Net 15 &) Net30 CJ Net 45 C1 Net 60"]       # DOC007 as read by OCR
+    result = verify_extraction(_document(doc), _extraction(payment_terms=_found("Net 30", "&) Net30", 8)))
+    assert result["fields"]["payment_terms"]["status"] == "flagged"
+    assert "several payment options" in result["fields"]["payment_terms"]["reason"]

@@ -52,6 +52,7 @@ def verify_extraction(document: dict, extraction) -> dict:
     context = {
         "date_order": _date_order_hint(all_text),
         "renewal_wording": _renewal_wording(lines),
+        "lines": lines,
     }
 
     fields = {
@@ -191,6 +192,15 @@ def _rule_payment(value, quote, context, evidence):
     if not match:
         return f"'{value}' is not in 'Net N' form."
     days = int(match.group(1))
+
+    # A checkbox form prints every option (Net 15, Net 30, ...). Which one is ticked cannot be
+    # confirmed from text alone, so if the cited lines list several options, a human checks.
+    cited = _cited_text(context["lines"], evidence["line_start"], evidence["line_end"])
+    options = sorted({int(n) for n in re.findall(r"net\s*(\d+)", cited, re.IGNORECASE)})
+    if len(options) > 1:
+        return ("The cited lines list several payment options (" + ", ".join(f"Net {n}" for n in options)
+                + "); which one is selected cannot be confirmed from the text.")
+
     disagreement = words_digits_disagree(quote)
     if disagreement:
         return disagreement
