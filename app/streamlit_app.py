@@ -56,10 +56,18 @@ reviews = load_reviews()
 
 
 def review_state(r):
-    """'waiting' / 'done' for documents handed to a human, '-' for the rest."""
+    """What a person still has to do for this document.
+
+    blocked:      no account linked yet (needs_review, no_match) - nothing happens until a person decides
+    check fields: already linked, a person only confirms the flagged fields (link_with_flags)
+    done:         a person has saved a decision
+    -:            nothing to do (link, no_action)
+    """
     if r["action"] not in NEEDS_A_HUMAN:
         return "-"
-    return "done" if latest_review(r["doc_id"], reviews) else "waiting"
+    if latest_review(r["doc_id"], reviews):
+        return "done"
+    return "check fields" if r["action"] == "link_with_flags" else "blocked"
 
 
 st.dataframe(
@@ -75,11 +83,21 @@ st.dataframe(
 )
 
 # Review queue: make it obvious which documents are waiting for a person
-waiting = [r["doc_id"] for r in results if review_state(r) == "waiting"]
+blocked = [r["doc_id"] for r in results if review_state(r) == "blocked"]
+to_check = [r["doc_id"] for r in results if review_state(r) == "check fields"]
 done = [r["doc_id"] for r in results if review_state(r) == "done"]
+waiting = blocked + to_check
+automatic = len(results) - len(waiting) - len(done)
 if waiting:
-    st.warning(f"**Review queue: {len(waiting)} waiting** - {', '.join(waiting)}"
-               + (f"  \nAlready reviewed: {', '.join(done)}" if done else ""))
+    lines = [f"**Review queue: {len(blocked)} blocked, {len(to_check)} to check** "
+             f"({automatic} of {len(results)} documents needed no one)"]
+    if blocked:
+        lines.append(f"Blocked, no account linked yet: {', '.join(blocked)}")
+    if to_check:
+        lines.append(f"Linked, confirm the flagged fields: {', '.join(to_check)}")
+    if done:
+        lines.append(f"Already reviewed: {', '.join(done)}")
+    st.warning("  \n".join(lines))
 else:
     st.success("Review queue is empty: every handed-over document has a human decision.")
 
@@ -88,10 +106,11 @@ else:
 # ---------------------------------------------------------------------------
 doc_ids = [r["doc_id"] for r in results]
 first_waiting = doc_ids.index(waiting[0]) if waiting else 0   # open the first waiting document by default
+state_by_doc = {r["doc_id"]: review_state(r) for r in results}
 doc_id = st.selectbox(
     "Open a document", doc_ids, index=first_waiting,
     format_func=lambda d: f"{d}  ({next(r['action'] for r in results if r['doc_id'] == d)}"
-                          f"{', needs a human' if d in waiting else ''})",
+                          f"{', ' + state_by_doc[d] if state_by_doc[d] in ('blocked', 'check fields') else ''})",
 )
 result = next(r for r in results if r["doc_id"] == doc_id)
 action = result["action"]
@@ -169,7 +188,7 @@ else:
     st.divider()
     st.header("Human review")
     st.info(f"Not needed for {doc_id}: the pipeline's action is **{action}**, so nothing was handed to a person. "
-            "Pick a document marked 'needs a human' above to see the review form.")
+            "Pick a document marked 'blocked' or 'check fields' above to see the review form.")
 
 # ---------------------------------------------------------------------------
 with st.expander("Document text the LLM saw (numbered lines)"):
